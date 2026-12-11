@@ -24,6 +24,30 @@
           "value": "这个猜想问的是，要求两个系数互素后，所得最大不可表示整数是否总能达到同一对生成元的经典弗罗贝尼乌斯数的四倍。"
         }
       },
+      "review": {
+        "boundary_cases": "A generator may equal two and either ordering is allowed. A zero coefficient is allowed when its partner is one. The value is positive infinity if the missing set has no greatest element.",
+        "correspondence": {
+          "conclusion": "The integer four times the classical value is embedded into the extended reals and required to be at most the primitive value for the same pair of generators.",
+          "correspondence": "The frozen target keeps the exact generator bounds, the integer complement of the primitive representations, the greatest element convention and the non-strict lower bound.",
+          "definitions": "The classical value is the product of the generators minus their sum. The primitive value is the greatest integer with no representation by relatively prime nonnegative integer coefficients, with the positive infinity convention.",
+          "hypotheses": "The two generators are integers at least two and relatively prime. Lean expresses coprimality on their natural absolute values, which equal the generators on this domain.",
+          "reviewer": "site-review-h-F8nU3m8DB6Tuce-1v0G3ktFQwja0M6b4cCrgeAilE",
+          "scope": "The proposition covers the whole of Conjecture Seven dot Two. Conjecture Seven dot Three on the same page uses a successor and the quotient of the primitive values for two generator pairs.",
+          "source_statement": "Grace Natalie Jaffe states the universal fourfold lower bound in Conjecture Seven dot Two on page eighteen of the first arXiv version. Section Three on pages five and six supplies both definitions."
+        },
+        "dependencies": "The classical arithmetic substitution uses the two-generator formula credited to Sylvester in Section Three. The finite-tail theorem is background to the definition and adds no hypothesis to the Lean proposition.",
+        "domains": "The generators, coefficients and missing values are integers. The coefficients are nonnegative. The order comparison uses the extended reals after embedding the integer bound exactly.",
+        "evidence": {
+          "audit_sha256": "b7ac686748c6e03a8fd1ea2243c5fd0b0f01f97e39f66d839073b84d9472790e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3129808049596cc4145fb198b515c8b1a67aae4fa8d818d1b6ea526d87b38590"
+        },
+        "nonvacuity": "The pair two and three satisfies every hypothesis. Theorem Four dot Three gives a finite greatest missing integer for all admissible pairs.",
+        "preparer": "site-publication-47e649e3ef5f96c499b1a04ce3f623a4b6c64f18",
+        "reviewer": "site-review-h-F8nU3m8DB6Tuce-1v0G3ktFQwja0M6b4cCrgeAilE",
+        "source_sha256": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682",
+        "target_digest": "62973589140da3b90017e835f0b4036626b3be5054c710a5841c8cfe8cde97df"
+      },
       "source": {
         "authors": [
           "Grace Natalie Jaffe"
@@ -34,7 +58,7 @@
         "revision": "47e649e3ef5f96c499b1a04ce3f623a4b6c64f18",
         "sha256": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "62973589140da3b90017e835f0b4036626b3be5054c710a5841c8cfe8cde97df"
     }
   }
