@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The generators satisfy $a,b\\in\\mathbb{Z}$, $a\\ge 2$, $b\\ge 2$, and $\\gcd(a,b)=1$. Either ordering of the generators is allowed.",
+      "id": "generator-domain",
+      "lean_fragment": "∀ a b : ℤ, 2 ≤ a → 2 ≤ b → a.natAbs.Coprime b.natAbs →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The classical Frobenius number $f(a,b)=ab-a-b$ is the largest integer that cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$.",
+      "id": "classical-number",
+      "lean_fragment": "4 * (a * b - a - b)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$ and $\\gcd(x,y)=1$",
+      "id": "primitive-representation",
+      "lean_fragment": "∃ x y : ℤ, 0 ≤ x ∧ 0 ≤ y ∧ x.natAbs.Coprime y.natAbs ∧ a * x + b * y = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Let $g(a,b)$ be the largest integer that cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$ and $\\gcd(x,y)=1$, taking $g(a,b)=+\\infty$ if the set of missing integers has no greatest element.",
+      "id": "greatest-missing-integer",
+      "lean_fragment": "let missing : Set ℤ := {n | ¬ represented a b n}\n    exact\n      if h : ∃ m : ℤ, IsGreatest missing m then (((h.choose : ℤ) : ℝ) : EReal)\n      else ⊤",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Does the inequality\n$$\ng(a,b)\\ge 4f(a,b)\n$$\nhold for every such pair $a,b$?",
+      "id": "fourfold-lower-bound",
+      "lean_fragment": "∀ a b : ℤ, 2 ≤ a → 2 ≤ b → a.natAbs.Coprime b.natAbs →\n    (((4 * (a * b - a - b) : ℤ) : ℝ) : EReal) ≤ g a b",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-47e649e3ef5f96c499b1a04ce3f623a4b6c64f18",
+  "reading": {
+    "en": {
+      "contribution": "The formal proposition states the fourfold lower bound for every pair of coprime integer generators at least two. It uses the classical two-generator formula and defines the primitive number from the missing integers.",
+      "credit": "Grace Natalie Jaffe posed the fourfold lower bound in Conjecture Seven dot Two. She credits James Joseph Sylvester with the classical two-generator formula and proves finiteness of the primitive number in Theorem Four dot Three.",
+      "motivation": "Requiring the two coefficients to be relatively prime can raise the greatest missing integer. Jaffe asks whether it always reaches at least four times the classical Frobenius number for the same two generators.",
+      "statement": "Let $a$ and $b$ be coprime integers with $a,b\\ge 2$. The classical Frobenius number $f(a,b)=ab-a-b$ is the largest integer that cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$. Let $g(a,b)$ be the largest integer that cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$ and $\\gcd(x,y)=1$, taking $g(a,b)=+\\infty$ if the set of missing integers has no greatest element.\n\nDoes the inequality\n$$\ng(a,b)\\ge 4f(a,b)\n$$\nhold for every such pair $a,b$?",
+      "title": "Jaffe’s conjectured fourfold lower bound for primitive Frobenius numbers"
+    },
+    "zh": {
+      "contribution": "形式化命题保留了对所有不小于二的互素整数生成元的四倍下界。经典弗罗贝尼乌斯数采用两生成元公式，本原弗罗贝尼乌斯数按不可本原表示的整数定义。",
+      "credit": "格蕾丝·娜塔莉·雅菲在猜想七点二提出四倍下界。她将经典两生成元公式归功于詹姆斯·约瑟夫·西尔维斯特，并在定理四点三证明本原弗罗贝尼乌斯数的有限性。",
+      "motivation": "要求两个系数互素，可能使最大不可表示整数变大。雅菲问，对同一对生成元，这个整数是否始终至少是经典弗罗贝尼乌斯数的四倍。",
+      "statement": "设 $a$ 和 $b$ 是互素整数，且 $a,b\\ge 2$。经典弗罗贝尼乌斯数 $f(a,b)=ab-a-b$ 是不能写成 $ax+by$ 的最大整数，其中 $x,y\\in\\mathbb{Z}_{\\ge 0}$。设 $g(a,b)$ 是不能写成 $ax+by$ 的最大整数，其中 $x,y\\in\\mathbb{Z}_{\\ge 0}$ 且 $\\gcd(x,y)=1$。若不可表示的整数集合没有最大元，则令 $g(a,b)=+\\infty$。\n\n对每一对满足上述条件的 $a,b$，是否都有\n$$\ng(a,b)\\ge 4f(a,b)\n$$\n？",
+      "title": "Jaffe 关于本原弗罗贝尼乌斯数四倍下界的猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-211728-4ED2-JaffePrimitiveFrobeniusFourfoldLowerBound",
+  "review_scope": {
+    "boundary_cases": "A generator may equal two and either ordering is allowed. A zero coefficient is allowed when its partner is one. The value is positive infinity if the missing set has no greatest element.",
+    "correspondence": {
+      "conclusion": "The integer four times the classical value is embedded into the extended reals and required to be at most the primitive value for the same pair of generators.",
+      "correspondence": "The frozen target keeps the exact generator bounds, the integer complement of the primitive representations, the greatest element convention and the non-strict lower bound.",
+      "definitions": "The classical value is the product of the generators minus their sum. The primitive value is the greatest integer with no representation by relatively prime nonnegative integer coefficients, with the positive infinity convention.",
+      "hypotheses": "The two generators are integers at least two and relatively prime. Lean expresses coprimality on their natural absolute values, which equal the generators on this domain.",
+      "reviewer": "site-review-h-F8nU3m8DB6Tuce-1v0G3ktFQwja0M6b4cCrgeAilE",
+      "scope": "The proposition covers the whole of Conjecture Seven dot Two. Conjecture Seven dot Three on the same page uses a successor and the quotient of the primitive values for two generator pairs.",
+      "source_statement": "Grace Natalie Jaffe states the universal fourfold lower bound in Conjecture Seven dot Two on page eighteen of the first arXiv version. Section Three on pages five and six supplies both definitions."
+    },
+    "dependencies": "The classical arithmetic substitution uses the two-generator formula credited to Sylvester in Section Three. The finite-tail theorem is background to the definition and adds no hypothesis to the Lean proposition.",
+    "domains": "The generators, coefficients and missing values are integers. The coefficients are nonnegative. The order comparison uses the extended reals after embedding the integer bound exactly.",
+    "nonvacuity": "The pair two and three satisfies every hypothesis. Theorem Four dot Three gives a finite greatest missing integer for all admissible pairs.",
+    "preparer": "site-publication-47e649e3ef5f96c499b1a04ce3f623a4b6c64f18",
+    "reviewer": "site-review-h-F8nU3m8DB6Tuce-1v0G3ktFQwja0M6b4cCrgeAilE",
+    "source_sha256": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682",
+    "target_digest": "62973589140da3b90017e835f0b4036626b3be5054c710a5841c8cfe8cde97df"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Grace Natalie Jaffe"
+    ],
+    "locator": "Section Seven, Conjecture Seven dot Two on page eighteen, with the definitions in Section Three on pages five and six.",
+    "path": "README.md",
+    "prior_credit": "Grace Natalie Jaffe states the conjecture. Section Three credits James Joseph Sylvester with the classical formula for two generators. Jaffe proves finiteness for positive coprime generators in Theorem Four dot Three.",
+    "revision": "47e649e3ef5f96c499b1a04ce3f623a4b6c64f18",
+    "sha256": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682"
+  },
+  "source_digest": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682",
+  "sources": {
+    "README.md": {
+      "sha256": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  let represented (a b n : ℤ) : Prop :=\n    ∃ x y : ℤ, 0 ≤ x ∧ 0 ≤ y ∧ x.natAbs.Coprime y.natAbs ∧ a * x + b * y = n\n  let g (a b : ℤ) : EReal := by\n    classical\n    let missing : Set ℤ := {n | ¬ represented a b n}\n    exact\n      if h : ∃ m : ℤ, IsGreatest missing m then (((h.choose : ℤ) : ℝ) : EReal)\n      else ⊤\n  ∀ a b : ℤ, 2 ≤ a → 2 ≤ b → a.natAbs.Coprime b.natAbs →\n    (((4 * (a * b - a - b) : ℤ) : ℝ) : EReal) ≤ g a b\n",
+    "state": "preparing",
+    "target_digest": "62973589140da3b90017e835f0b4036626b3be5054c710a5841c8cfe8cde97df"
+  },
+  "target_id": "proposition"
+}

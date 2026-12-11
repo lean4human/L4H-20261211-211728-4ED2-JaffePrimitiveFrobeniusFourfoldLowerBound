@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The endpoint two is included for either generator. Both orders of any admissible pair are covered.",
+      "clause": "generator-domain",
+      "conclusion": "For each pair satisfying the three hypotheses the target imposes the comparison using the same two generators.",
+      "definitions": "Their natural absolute values coincide with the positive generators, so the Lean coprimality predicate tests the required greatest common divisor.",
+      "dependencies": "Integer order and natural coprimality express the hypotheses without importing a theorem specific to this conjecture.",
+      "hypotheses": "The separate lower bounds of two and coprimality reproduce the hypotheses stated in Conjecture Seven dot Two.",
+      "nonvacuity": "The ordered pairs two and three and three and two satisfy the lower bounds and coprimality.",
+      "quantifiers": "Both generators are universally quantified over the integers. The implications restrict their pairs to the admissible domain.",
+      "scope_and_credit": "Jaffe gives these generator conditions in Conjecture Seven dot Two. The neighboring successor-ratio conjecture begins with the lower bound of three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The formula covers a generator equal to two and either ordering. Integer subtraction has its ordinary meaning.",
+      "clause": "classical-number",
+      "conclusion": "The expression is multiplied by four in the integers before being embedded into the extended reals for the comparison.",
+      "definitions": "The product minus the sum equals the greatest classically nonrepresentable integer by the two-generator formula in Section Three.",
+      "dependencies": "Page five gives the formula and credits its proof to Sylvester. The target encodes the formula by integer arithmetic.",
+      "hypotheses": "The generators are positive and coprime in the target, which are the hypotheses of the classical two-generator formula.",
+      "nonvacuity": "For the admissible pair two and three the classical formula gives one and the comparison threshold is four.",
+      "quantifiers": "The integer expression is evaluated separately for each pair bound by the two universal generator quantifiers.",
+      "scope_and_credit": "Sylvester’s classical identity supplies the classical side of Jaffe’s comparison with the primitive value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When either coefficient is zero the other must be one. Two zero coefficients fail the coprimality test.",
+      "clause": "primitive-representation",
+      "conclusion": "The missing set negates the complete existential predicate, so a candidate is missing precisely when every proposed coefficient pair fails the required conditions.",
+      "definitions": "The linear combination must equal the candidate. The coefficients are nonnegative and their natural absolute values are coprime.",
+      "dependencies": "Taking natural absolute values preserves nonnegative coefficients, so the Lean coprimality predicate expresses greatest common divisor one.",
+      "hypotheses": "The outer coprimality is between the generators. The inner coprimality and nonnegativity are conditions on the representing coefficients.",
+      "nonvacuity": "The pairs one and zero and zero and one represent the generators. Every negative integer is missing for the admitted positive generators.",
+      "quantifiers": "At a fixed pair and integer candidate the predicate existentially quantifies two integer coefficients. One valid pair suffices for representation.",
+      "scope_and_credit": "Section Three supplies Jaffe’s primitive representation definition, which is used by both conjectures on page eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Negative integers are missing, so the set is nonempty. A nonempty set of integers without a greatest member is unbounded above.",
+      "clause": "greatest-missing-integer",
+      "conclusion": "The greatest element, when present, is unique and is embedded exactly. The other branch is the top element of the extended real numbers.",
+      "definitions": "The missing set is the complement of the primitive representation predicate. Being greatest requires membership and bounding every member from above.",
+      "dependencies": "Classical choice selects the greatest member whose uniqueness fixes the value. The extended real embedding preserves the selected integer.",
+      "hypotheses": "The generator hypotheses are retained. Existence of a maximum is tested in the definition and requires no additional hypothesis in the target.",
+      "nonvacuity": "The missing set contains negative integers and Jaffe’s finite-tail theorem gives a greatest missing integer for every admissible pair.",
+      "quantifiers": "The missing set ranges over all integers. The existence test ranges over all possible integer greatest elements.",
+      "scope_and_credit": "Section Three gives the greatest-missing-integer definition and supremum description. Jaffe proves finiteness in Theorem Four dot Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality is permitted. An endpoint generator of two is included, and the target places no upper cutoff on the generators.",
+      "clause": "fourfold-lower-bound",
+      "conclusion": "The paper places the primitive value on the greater-than-or-equal side. Lean exchanges the operands and uses less-than-or-equal, preserving the same lower bound.",
+      "definitions": "The Lean left operand is the embedding of four times the classical integer value. The right operand is the primitive extended real value.",
+      "dependencies": "Sylvester’s formula identifies the classical value. Jaffe’s primitive definition identifies the other operand, and the coercions preserve integer arithmetic and order.",
+      "hypotheses": "The explicit hypotheses are that both generators are at least two and are coprime. The finite range of the motivating data supplies no bound on either generator.",
+      "nonvacuity": "Two and three satisfy the hypotheses. Theorem Four dot Three ensures that on the conjecture domain both operands are finite numbers.",
+      "quantifiers": "The bound applies to every admissible integer pair, and both Frobenius values are taken at that same pair.",
+      "scope_and_credit": "This is the whole of Jaffe’s Conjecture Seven dot Two. The separately posed successor-ratio conjecture requires a least coprime successor and concerns two generator pairs.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3129808049596cc4145fb198b515c8b1a67aae4fa8d818d1b6ea526d87b38590",
+  "repository": "lean4human/L4H-20261211-211728-4ED2-JaffePrimitiveFrobeniusFourfoldLowerBound",
+  "reviewer_operation": "site-review-h-F8nU3m8DB6Tuce-1v0G3ktFQwja0M6b4cCrgeAilE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "On page eighteen Grace Natalie Jaffe gives the complete universal Conjecture Seven dot Two and invites proof or disproof after the next conjecture. Section Three supplies the classical and primitive Frobenius numbers and the infinity convention. The audit anchors the exact domain conditions, the representation predicate, the greatest missing value and the fourfold non-strict lower bound. The preceding data range and the neighboring conjecture supply no premise to this proposition.",
+  "source_digest": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682",
+  "target_id": "proposition"
+}
