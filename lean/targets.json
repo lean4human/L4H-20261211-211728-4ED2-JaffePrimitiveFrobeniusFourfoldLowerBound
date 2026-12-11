@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-211728-4ED2-JaffePrimitiveFrobeniusFourfoldLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $a$ and $b$ be coprime integers with $a,b\\ge 2$. The classical Frobenius number $f(a,b)=ab-a-b$ is the largest integer that cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$. Let $g(a,b)$ be the largest integer that cannot be written as $ax+by$ with $x,y\\in\\mathbb{Z}_{\\ge 0}$ and $\\gcd(x,y)=1$, taking $g(a,b)=+\\infty$ if the set of missing integers has no greatest element.\n\nDoes the inequality\n$$\ng(a,b)\\ge 4f(a,b)\n$$\nhold for every such pair $a,b$?",
+          "title": "Jaffe’s conjectured fourfold lower bound for primitive Frobenius numbers",
+          "value": "The conjecture asks whether requiring the two coefficients to be coprime always makes the largest missing integer at least four times the classical Frobenius number for the same pair of generators."
+        },
+        "zh": {
+          "statement": "设 $a$ 和 $b$ 是互素整数，且 $a,b\\ge 2$。经典弗罗贝尼乌斯数 $f(a,b)=ab-a-b$ 是不能写成 $ax+by$ 的最大整数，其中 $x,y\\in\\mathbb{Z}_{\\ge 0}$。设 $g(a,b)$ 是不能写成 $ax+by$ 的最大整数，其中 $x,y\\in\\mathbb{Z}_{\\ge 0}$ 且 $\\gcd(x,y)=1$。若不可表示的整数集合没有最大元，则令 $g(a,b)=+\\infty$。\n\n对每一对满足上述条件的 $a,b$，是否都有\n$$\ng(a,b)\\ge 4f(a,b)\n$$\n？",
+          "title": "Jaffe 关于本原弗罗贝尼乌斯数四倍下界的猜想",
+          "value": "这个猜想问的是，要求两个系数互素后，所得最大不可表示整数是否总能达到同一对生成元的经典弗罗贝尼乌斯数的四倍。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Grace Natalie Jaffe"
+        ],
+        "locator": "Section Seven, Conjecture Seven dot Two on page eighteen, with the definitions in Section Three on pages five and six.",
+        "path": "README.md",
+        "prior_credit": "Grace Natalie Jaffe states the conjecture. Section Three credits James Joseph Sylvester with the classical formula for two generators. Jaffe proves finiteness for positive coprime generators in Theorem Four dot Three.",
+        "revision": "47e649e3ef5f96c499b1a04ce3f623a4b6c64f18",
+        "sha256": "aeaa8340c6f79b771c906e1eef7ecbadbd7e64d6f5f14055a041443bbc972682"
+      },
+      "state": "preparing",
+      "target_digest": "62973589140da3b90017e835f0b4036626b3be5054c710a5841c8cfe8cde97df"
+    }
+  }
 }
